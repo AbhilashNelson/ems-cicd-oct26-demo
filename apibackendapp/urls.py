@@ -7,6 +7,7 @@ from rest_framework_simplejwt.views import TokenRefreshView
 #Define an object 'router' of the DefaultRouter class
 router = DefaultRouter()
 
+#just a comment
 #now we register all the views to its corresponding end points that we give
 router.register(r'departments',views.DepartmentViewSet) #r for considering the text as 'raw text'
 router.register(r'employees',views.EmployeeViewSet)
