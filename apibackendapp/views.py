@@ -72,7 +72,7 @@ class LoginAPIView(APIView):
                 #if the username or password is not valid
                 return Response({
                     "status":status.HTTP_401_UNAUTHORIZED,
-                    "message":"So so sorryy!!!! dear... Invalid username or password"
+                    "message":"Why take the pain?? its wrong!! Invalid username or password"
                     },status=status.HTTP_401_UNAUTHORIZED)
         else:
             #if the provided data by the user is not valid, we have to send a bad request status
